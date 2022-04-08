@@ -1,3 +1,0 @@
-**Create Task Idea:**
-
-For my Create Task idea, I can create a Number Guessing game, where the user would have to guess a randomized number from 0 to 50. If the guessed answer is less than the correct answer, the computer would say, "Too low, go higher." If the guessed answer is greater than the correct answer, the computer would say, "Too high, go lower." If the user guesses it correctly, the computer would say, "You guessed it." The user will be given 6 tries to guess the answer correctly.
