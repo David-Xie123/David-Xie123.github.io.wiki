@@ -98,4 +98,26 @@
 
 **Lecture 2: CRD-2**
 
-* 
+* Design!
+   * Creation
+      * Thoughtful
+      * Intention
+      * Empathetic
+* 1: Ideation
+* 2: Specification
+   * Wireframes
+* 3: Prototyping
+   * Develop
+* 4: Testing
+   * Feedback
+   * After step 4, go back to steps 1, 2, or 3
+* Recommended to write first ideation on paper before committing it to the computer
+   * Think about what you will include on the computer and what you will not include
+* A wireframe is simply laying out some boxes for a project design
+   * You can show the wireframe to people and get some feedback
+* After testing a prototype, look at how you can improve
+   * If the original prototype has a problem, you can work on how to solve the problem
+* After testing the first ideation, you can work on a second
+   * Think about all the features you can add to the first ideation
+* Make sure that the final project is exactly what you want it to be
+* After you are done with the final project, you can publish it online for other users to try out
